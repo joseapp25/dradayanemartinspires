@@ -5,7 +5,7 @@
    ========================================================================== */
 const CONFIG = {
   whatsappNumber: '5521995277031',
-  defaultMessage: 'Olá, Dra. Dayane! Gostaria de agendar uma avaliação.',
+  defaultMessage: 'Olá Dra. Dayane! Eu gostaria de agendar uma avaliação.',
 };
 
 /* ==========================================================================
