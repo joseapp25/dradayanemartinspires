@@ -100,10 +100,14 @@
           </div>
         </div>
         <figure class="hero__media">
-          <!-- TODO: substituir por <picture> com AVIF/WebP -->
-          <div class="placeholder" role="img" aria-label="Espaço reservado para fotografia profissional da Dra. Dayane">
-            <span>Fotografia profissional<br><small>proporção 4:5</small></span>
-          </div>
+          <picture>
+            <source srcset="assets/dayane-hero.avif" type="image/avif">
+            <source srcset="assets/dayane-hero.webp" type="image/webp">
+            <img src="assets/dayane-hero.jpg"
+                alt="Retrato da Dra. Dayane Martins Pires, biomédica esteta"
+                fetchpriority="high"
+                decoding="async">
+          </picture>
         </figure>
       </div>
     </section>

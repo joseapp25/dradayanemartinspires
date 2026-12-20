@@ -142,7 +142,7 @@ h3 { font-size: 1.2rem; font-weight: 500; }
    6. HERO
    ========================================================================== */
 .hero { background: var(--sand100); padding-block: clamp(2.5rem, 7vw, 6rem); }
-.hero__grid { display: grid; gap: 2.5rem; align-items: center; }
+.hero__grid { display: grid; gap: 2.5rem; }
 .hero__media { max-width: 480px; }
 .hero h1 { max-width: 16ch; }
 .hero .lead { margin-top: 1.5rem; }
@@ -150,6 +150,28 @@ h3 { font-size: 1.2rem; font-weight: 500; }
 @media (min-width: 900px) {
     .hero__grid { grid-template-columns: 1.1fr .9fr; gap: 5rem; }
     .hero__media { justify-self: end; }
+}
+
+.hero__media { position: relative; max-width: 480px; }
+
+.hero__media img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: right;   /* ajuste se cortar o rosto */
+    border-radius: var(--radius);
+    position: relative;
+    z-index: 1;
+    transform: scaleX(-1);
+}
+
+/* Moldura deslocada atrás da foto */
+.hero__media::before {
+    content: "";
+    position: absolute;
+    inset: 1.2rem -1.2rem -1.2rem 1.2rem;
+    border: 1px solid var(--sand400);
+    border-radius: var(--radius);
 }
 
 /* ==========================================================================
